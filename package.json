@@ -1,0 +1,32 @@
+{
+  "name": "ultra-betbot",
+  "version": "1.0.0",
+  "description": "Advanced Telegram betting bot with multiple strategies and platforms",
+  "main": "ULTRA BETBOT.js",
+  "scripts": {
+    "start": "node ULTRA BETBOT.js",
+    "dev": "nodemon ULTRA BETBOT.js"
+  },
+  "keywords": [
+    "telegram-bot",
+    "betting",
+    "gambling",
+    "martingale",
+    "6lottery",
+    "777bigwin",
+    "cklottery"
+  ],
+  "author": "@EvilDenom",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "canvas": "^2.11.2",
+    "fs": "^0.0.1-security",
+    "https": "^1.0.0",
+    "path": "^0.12.7",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
